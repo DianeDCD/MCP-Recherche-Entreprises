@@ -1,0 +1,19 @@
+[Unit]
+Description=MCP Recherche entreprises Liminalab
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=mcp-entreprises
+Group=mcp-entreprises
+WorkingDirectory=/opt/mcp-recherche-entreprises
+EnvironmentFile=/opt/mcp-recherche-entreprises/.env
+ExecStart=/opt/mcp-recherche-entreprises/.venv/bin/python /opt/mcp-recherche-entreprises/server.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

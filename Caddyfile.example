@@ -1,0 +1,4 @@
+# Modèle HTTPS uniquement : ajouter une protection MCP avant exposition.
+entreprises.exemple.fr {
+    reverse_proxy 127.0.0.1:8011
+}
