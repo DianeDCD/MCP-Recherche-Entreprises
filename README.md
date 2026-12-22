@@ -54,7 +54,6 @@ Copy-Item .env.example .env
 - [Déployer sur un serveur](docs/DEPLOIEMENT.md)
 - [Déposer le projet sur GitLab](docs/GITLAB.md)
 - [Architecture et limites](docs/TECHNIQUE.md)
-- [Provenance et validation](docs/VALIDATION.md)
 
 ## Accès et exports
 
